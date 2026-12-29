@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "denuNOPE",
+  "version": "1.3.3",
+  "description": "Hides games on SteamDB by DRM, anti-cheat, required launcher or publisher. You choose which.",
+  "incognito": "not_allowed",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icon-16.png",
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "permissions": ["storage", "unlimitedStorage"],
+  "host_permissions": [
+    "https://store.steampowered.com/*",
+    "https://api.steampowered.com/*"
+  ],
+  "action": {
+    "default_title": "denuNOPE filters",
+    "default_icon": {
+      "16": "icon-16.png",
+      "32": "icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://steamdb.info/*"],
+      "exclude_matches": [
+        "https://steamdb.info/app/*",
+        "https://steamdb.info/sub/*",
+        "https://steamdb.info/bundle/*",
+        "https://steamdb.info/calculator/*"
+      ],
+      "js": ["common.js", "early.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://steamdb.info/*"],
+      "exclude_matches": [
+        "https://steamdb.info/app/*",
+        "https://steamdb.info/sub/*",
+        "https://steamdb.info/bundle/*",
+        "https://steamdb.info/calculator/*"
+      ],
+      "js": ["filters.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ]
+}

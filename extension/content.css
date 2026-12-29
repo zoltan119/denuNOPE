@@ -1,0 +1,216 @@
+tr.app[data-denunope="hide"] {
+  display: none !important;
+}
+
+tr.app[data-denunope="dim"] {
+  opacity: 0.4;
+  box-shadow: inset 4px 0 0 #f06a00;
+}
+
+/* SteamDB's hover card sits at 1000000, so it always covers this. */
+#denunope {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 9000;
+  color: #ddd;
+  font: 14px/1.4 Inter, system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+#denunope[hidden],
+#denunope [hidden] {
+  display: none !important;
+}
+
+#denunope * {
+  all: revert; /* keeps SteamDB's own styles out */
+  box-sizing: border-box;
+}
+
+#denunope button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+#denunope :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+#denunope .pill {
+  display: flex;
+  gap: 10px;
+  padding: 8px 14px;
+  border: 1px solid #f06a00;
+  border-radius: 8px;
+  background: #16181d;
+}
+
+#denunope .pill:hover {
+  background: #22262f;
+}
+
+#denunope .pill-name {
+  font-weight: 700;
+  color: #ff8a2b;
+}
+
+#denunope .pill-count {
+  font-variant-numeric: tabular-nums;
+}
+
+#denunope .panel {
+  display: flex;
+  flex-direction: column;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  max-height: min(640px, calc(100vh - 140px));
+  margin-bottom: 8px;
+  border: 1px solid #343a46;
+  border-radius: 8px;
+  background: #16181d;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 50%);
+}
+
+/* Opened from the toolbar: below it, instead of above the button in the corner. */
+#denunope.from-toolbar .panel {
+  position: fixed;
+  top: 72px;
+  right: 16px;
+  margin: 0;
+  max-height: min(720px, calc(100vh - 88px));
+}
+
+#denunope .panel:focus {
+  outline: none;
+}
+
+#denunope .head {
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid #2a2f3a;
+}
+
+#denunope h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+#denunope .show {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aeb5c2;
+  cursor: pointer;
+}
+
+#denunope .list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+#denunope .group + .group {
+  border-top: 1px solid #2a2f3a;
+}
+
+#denunope .group-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+}
+
+#denunope .group-title::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid #8b93a3;
+  border-bottom: 2px solid #8b93a3;
+  transform: rotate(-45deg);
+}
+
+#denunope .group[open] > .group-title::before {
+  transform: rotate(45deg) translate(-2px, -2px);
+}
+
+#denunope .group-title:hover {
+  background: #1d2028;
+}
+
+#denunope .group-title:focus-visible,
+#denunope .filter:focus-within {
+  outline-offset: -2px;
+}
+
+#denunope .group-state {
+  margin-left: auto;
+  font-weight: 400;
+  color: #ff8a2b;
+}
+
+#denunope .filters {
+  padding: 0 0 10px;
+}
+
+#denunope .note {
+  margin: 0;
+  padding: 0 16px 6px 31px;
+  font-size: 13px;
+  color: #98a0ae;
+}
+
+#denunope .all {
+  margin: 0 0 4px 31px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 13px;
+  color: #7db4ff;
+}
+
+#denunope .all:hover {
+  text-decoration: underline;
+}
+
+#denunope .filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 16px 5px 31px;
+  cursor: pointer;
+}
+
+#denunope .filter:hover {
+  background: #1d2028;
+}
+
+#denunope .filter-name {
+  flex: 1;
+  min-width: 0;
+}
+
+#denunope input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #f06a00;
+  cursor: pointer;
+}
+
+#denunope .summary {
+  margin: 0;
+  padding: 10px 16px;
+  border-top: 1px solid #2a2f3a;
+  font-size: 13px;
+  color: #98a0ae;
+}

@@ -1,0 +1,59 @@
+{
+  "manifest_version": 2,
+  "name": "denuNOPE",
+  "version": "1.3.3",
+  "description": "Hides games on SteamDB by DRM, anti-cheat, required launcher or publisher. You choose which.",
+  "incognito": "not_allowed",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hide-denuvo-steamdb@local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["websiteContent"]
+      }
+    }
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "https://store.steampowered.com/*",
+    "https://api.steampowered.com/*"
+  ],
+  "browser_action": {
+    "default_title": "denuNOPE filters",
+    "default_icon": "icon.svg",
+    "default_area": "navbar"
+  },
+  "background": {
+    "scripts": ["common.js", "background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://steamdb.info/*"],
+      "exclude_matches": [
+        "https://steamdb.info/app/*",
+        "https://steamdb.info/sub/*",
+        "https://steamdb.info/bundle/*",
+        "https://steamdb.info/calculator/*"
+      ],
+      "js": ["common.js", "early.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://steamdb.info/*"],
+      "exclude_matches": [
+        "https://steamdb.info/app/*",
+        "https://steamdb.info/sub/*",
+        "https://steamdb.info/bundle/*",
+        "https://steamdb.info/calculator/*"
+      ],
+      "js": ["filters.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
