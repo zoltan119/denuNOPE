@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "denuNOPE",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Hides games on SteamDB by DRM, anti-cheat, required launcher or publisher. You choose which.",
   "incognito": "not_allowed",
   "minimum_chrome_version": "120",

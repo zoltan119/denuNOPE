@@ -1,6 +1,4 @@
-<p align="center"><img src="extension/icon.svg" alt="" width="88"></p>
-
-<h1 align="center">denuNOPE</h1>
+<p align="center"><img src="docs/banner.png" alt="denuNOPE. Hide DRM'd games on SteamDB." width="760"></p>
 
 <p align="center"><b>Hide games on SteamDB by DRM, anti-cheat, launcher or publisher.</b><br>
 A free, open source extension for Firefox, Zen, Chrome, Brave and other Chromium browsers.</p>

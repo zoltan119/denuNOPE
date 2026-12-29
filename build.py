@@ -9,7 +9,7 @@ from pathlib import Path
 
 here = Path(__file__).parent
 shared = {file.name: file for file in (here / "extension").iterdir()}
-chromium = {name: file for name, file in shared.items() if name != "icon.svg"}
+chromium = {name: file for name, file in shared.items() if not name.endswith(".svg")}
 chromium |= {file.name: file for file in (here / "chromium").iterdir()}
 
 versions = {json.loads(files["manifest.json"].read_text("utf-8"))["version"] for files in (shared, chromium)}
