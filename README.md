@@ -3,7 +3,7 @@
 <p align="center"><b>Hide games on SteamDB by DRM, anti-cheat, launcher or publisher.</b><br>
 A free, open source extension for Firefox and chromium browsers.</p>
 
-**[Download the latest version](../../releases/latest)** · [Privacy policy](PRIVACY.md) · [Report a problem](../../issues)
+**[Get it for Firefox](https://addons.mozilla.org/firefox/addon/denunope/)** · **[Get it for Chrome](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)** · [Privacy policy](PRIVACY.md) · [Report a problem](../../issues)
 
 ![SteamDB's sales page with the denuNOPE menu open. Denuvo is ticked, and the button says 14 games are hidden.](docs/menu.jpg)
 
@@ -25,7 +25,10 @@ Only Denuvo is on at first. The number on the button is how many games are hidde
 
 ## Install
 
-### Chrome, Brave, Edge and other Chromium browsers (version 120 or newer)
+- **Firefox and Zen** (Firefox 142 or newer): [denuNOPE on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/denunope/)
+- **Chrome, Brave, Edge and other Chromium browsers** (version 120 or newer): [denuNOPE on the Chrome Web Store](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)
+
+### Without the Chrome Web Store
 
 1. Download the Chromium zip from the [latest version](../../releases/latest) and unzip it into a folder you want to keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
@@ -33,9 +36,7 @@ Only Denuvo is on at first. The number on the button is how many games are hidde
 
 **To update,** put the new files in the same folder and press the reload button on that page. Removing the extension deletes everything it has looked up.
 
-### Firefox and Zen (Firefox 142 or newer)
-
-denuNOPE is not on Firefox Add-ons yet. The `.xpi` file here is not signed by Mozilla, so Firefox only loads it until the next restart: open `about:debugging`, choose **This Firefox**, then **Load Temporary Add-on**, and pick the file.
+If you switch to the store version later, remove this one, or both will run. The store version starts its first scan again.
 
 ## How it works
 
