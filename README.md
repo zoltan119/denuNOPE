@@ -3,7 +3,7 @@
 <p align="center"><b>Hide games on SteamDB by DRM, anti-cheat, launcher or publisher.</b><br>
 A free, open source extension for Firefox and chromium browsers.</p>
 
-**[Get it for Firefox](https://addons.mozilla.org/firefox/addon/denunope/)** · **[Get it for Chrome](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)** · [Privacy policy](PRIVACY.md) · [Report a problem](../../issues)
+**[Get it for Firefox](https://addons.mozilla.org/firefox/addon/denunope/)** · **[Get it for Chromium](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)** · [Privacy policy](PRIVACY.md) · [Report a problem](../../issues)
 
 ![SteamDB's sales page with the denuNOPE menu open. Denuvo is ticked, and the button says 14 games are hidden.](docs/menu.jpg)
 
@@ -25,8 +25,8 @@ Only Denuvo is on at first. The number on the button is how many games are hidde
 
 ## Install
 
-- **Firefox and Zen** (Firefox 142 or newer): [denuNOPE on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/denunope/)
-- **Chrome, Brave, Edge and other Chromium browsers** (version 120 or newer): [denuNOPE on the Chrome Web Store](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)
+- **Firefox** (version 142 or newer): [denuNOPE on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/denunope/)
+- **Chromium** (version 120 or newer): [denuNOPE on the Chrome Web Store](https://chromewebstore.google.com/detail/denunope/haegmojciikpbbkgmbdaljfhblciacgn)
 
 ### Without the Chrome Web Store
 
@@ -55,7 +55,7 @@ denuNOPE sends the IDs of the games in the list to Steam, without your login or 
 - Some games use DRM, anti-cheat or a launcher without saying so on Steam. Those stay visible.
 - A game is visible until it has been checked. If you scroll fast on your first visit, you can still see some that disappear a moment later.
 - Adult-only games take the longest, because their Steam pages need a login and denuNOPE has to look them up another way.
-- Of the Chromium browsers, only Brave has been tested.
+- On Chromium, it has been tested in one browser so far.
 
 ## Changing it
 

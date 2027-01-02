@@ -1,6 +1,6 @@
 """Packs denuNOPE for both kinds of browser. Run:  python build.py
 
-denunope.xpi           Firefox and Zen: extension/ as it is
+denunope.xpi           Firefox: extension/ as it is
 denunope-chromium.zip  Chromium: the same files with the manifest and icons from chromium/
 """
 import json
